@@ -1,0 +1,184 @@
+Cycle=0 Time=5000
+  LP-MON: PC TOGGLE           | PC=00000000
+  IF/ID : PC=00000000 | INS=00000000
+  ID/EX : OP1=00000000 | OP2=00000000 | RD=0 | ALU_CTRL=0 | WE=0
+  EX/MEM: ALU_OUT=00000000 | RD=0 | WE=0
+  MEM/WB: WB_DATA=00000000 | RD=0 | WE=0
+  OUTS  : PC=00000000 | INS=00500093 | ALU_RES=00000000
+---------------------------------------------------
+Cycle=1 Time=15000
+  LP-MON: PC HOLD (Low Power) | PC=00000000
+  IF/ID : PC=00000000 | INS=00000000
+  ID/EX : OP1=00000000 | OP2=00000000 | RD=0 | ALU_CTRL=0 | WE=0
+  EX/MEM: ALU_OUT=00000000 | RD=0 | WE=0
+  MEM/WB: WB_DATA=00000000 | RD=0 | WE=0
+  OUTS  : PC=00000000 | INS=00500093 | ALU_RES=00000000
+---------------------------------------------------
+Cycle=2 Time=25000
+  LP-MON: PC TOGGLE           | PC=00000004
+  IF/ID : PC=00000000 | INS=00500093
+  ID/EX : OP1=00000000 | OP2=00000000 | RD=0 | ALU_CTRL=0 | WE=0
+  EX/MEM: ALU_OUT=00000000 | RD=0 | WE=0
+  MEM/WB: WB_DATA=00000000 | RD=0 | WE=0
+  OUTS  : PC=00000004 | INS=00766113 | ALU_RES=00000000
+---------------------------------------------------
+Cycle=3 Time=35000
+  LP-MON: PC TOGGLE           | PC=00000008
+  IF/ID : PC=00000004 | INS=00766113
+  ID/EX : OP1=00000000 | OP2=00000005 | RD=1 | ALU_CTRL=0 | WE=1
+  EX/MEM: ALU_OUT=00000000 | RD=0 | WE=0
+  MEM/WB: WB_DATA=00000000 | RD=0 | WE=0
+  OUTS  : PC=00000008 | INS=00a50193 | ALU_RES=00000005
+---------------------------------------------------
+Cycle=4 Time=45000
+  LP-MON: PC TOGGLE           | PC=0000000c
+  IF/ID : PC=00000008 | INS=00a50193
+  ID/EX : OP1=00000000 | OP2=00000007 | RD=2 | ALU_CTRL=3 | WE=1
+  EX/MEM: ALU_OUT=00000005 | RD=1 | WE=1
+  MEM/WB: WB_DATA=00000000 | RD=0 | WE=0
+  OUTS  : PC=0000000c | INS=00c6f213 | ALU_RES=00000007
+---------------------------------------------------
+Cycle=5 Time=55000
+  LP-MON: PC TOGGLE           | PC=00000010
+  IF/ID : PC=0000000c | INS=00c6f213
+  ID/EX : OP1=00000000 | OP2=0000000a | RD=3 | ALU_CTRL=0 | WE=1
+  EX/MEM: ALU_OUT=00000007 | RD=2 | WE=1
+  MEM/WB: WB_DATA=00000005 | RD=1 | WE=1
+  OUTS  : PC=00000010 | INS=00f00293 | ALU_RES=0000000a
+  WB    : Write x1 <= 00000005
+---------------------------------------------------
+Cycle=6 Time=65000
+  LP-MON: PC TOGGLE           | PC=00000014
+  IF/ID : PC=00000010 | INS=00f00293
+  ID/EX : OP1=00000000 | OP2=0000000c | RD=4 | ALU_CTRL=2 | WE=1
+  EX/MEM: ALU_OUT=0000000a | RD=3 | WE=1
+  MEM/WB: WB_DATA=00000007 | RD=2 | WE=1
+  OUTS  : PC=00000014 | INS=00a0a333 | ALU_RES=00000000
+  WB    : Write x2 <= 00000007
+---------------------------------------------------
+Cycle=7 Time=75000
+  LP-MON: PC TOGGLE           | PC=00000018
+  IF/ID : PC=00000014 | INS=00a0a333
+  ID/EX : OP1=00000000 | OP2=0000000f | RD=5 | ALU_CTRL=0 | WE=1
+  EX/MEM: ALU_OUT=00000000 | RD=4 | WE=1
+  MEM/WB: WB_DATA=0000000a | RD=3 | WE=1
+  OUTS  : PC=00000018 | INS=00e103b3 | ALU_RES=0000000f
+  WB    : Write x3 <= 0000000a
+---------------------------------------------------
+Cycle=8 Time=85000
+  LP-MON: PC TOGGLE           | PC=0000001c
+  IF/ID : PC=00000018 | INS=00e103b3
+  ID/EX : OP1=00000005 | OP2=00000000 | RD=6 | ALU_CTRL=5 | WE=1
+  EX/MEM: ALU_OUT=0000000f | RD=5 | WE=1
+  MEM/WB: WB_DATA=00000000 | RD=4 | WE=1
+  OUTS  : PC=0000001c | INS=401203b3 | ALU_RES=00000000
+  WB    : Write x4 <= 00000000
+---------------------------------------------------
+Cycle=9 Time=95000
+  LP-MON: PC TOGGLE           | PC=00000020
+  IF/ID : PC=0000001c | INS=401203b3
+  ID/EX : OP1=00000007 | OP2=00000000 | RD=7 | ALU_CTRL=0 | WE=1
+  EX/MEM: ALU_OUT=00000000 | RD=6 | WE=1
+  MEM/WB: WB_DATA=0000000f | RD=5 | WE=1
+  OUTS  : PC=00000020 | INS=005164b3 | ALU_RES=00000007
+  WB    : Write x5 <= 0000000f
+---------------------------------------------------
+Cycle=10 Time=105000
+  LP-MON: PC TOGGLE           | PC=00000024
+  IF/ID : PC=00000020 | INS=005164b3
+  ID/EX : OP1=00000000 | OP2=00000005 | RD=7 | ALU_CTRL=1 | WE=1
+  EX/MEM: ALU_OUT=00000007 | RD=7 | WE=1
+  MEM/WB: WB_DATA=00000000 | RD=6 | WE=1
+  OUTS  : PC=00000024 | INS=0041c533 | ALU_RES=fffffffb
+  WB    : Write x6 <= 00000000
+---------------------------------------------------
+Cycle=11 Time=115000
+  LP-MON: PC TOGGLE           | PC=00000028
+  IF/ID : PC=00000024 | INS=0041c533
+  ID/EX : OP1=00000007 | OP2=0000000f | RD=9 | ALU_CTRL=3 | WE=1
+  EX/MEM: ALU_OUT=fffffffb | RD=7 | WE=1
+  MEM/WB: WB_DATA=00000007 | RD=7 | WE=1
+  OUTS  : PC=00000028 | INS=xxxxxxxx | ALU_RES=0000000f
+  WB    : Write x7 <= 00000007
+---------------------------------------------------
+Cycle=12 Time=125000
+  LP-MON: PC HOLD (Low Power) | PC=00000028
+  IF/ID : PC=00000024 | INS=0041c533
+  ID/EX : OP1=00000007 | OP2=0000000f | RD=9 | ALU_CTRL=3 | WE=1
+  EX/MEM: ALU_OUT=fffffffb | RD=7 | WE=1
+  MEM/WB: WB_DATA=00000007 | RD=7 | WE=1
+  OUTS  : PC=00000028 | INS=xxxxxxxx | ALU_RES=0000000f
+  WB    : Write x7 <= 00000007
+---------------------------------------------------
+Cycle=13 Time=135000
+  LP-MON: PC HOLD (Low Power) | PC=00000028
+  IF/ID : PC=00000024 | INS=0041c533
+  ID/EX : OP1=00000007 | OP2=0000000f | RD=9 | ALU_CTRL=3 | WE=1
+  EX/MEM: ALU_OUT=fffffffb | RD=7 | WE=1
+  MEM/WB: WB_DATA=00000007 | RD=7 | WE=1
+  OUTS  : PC=00000028 | INS=xxxxxxxx | ALU_RES=0000000f
+  WB    : Write x7 <= 00000007
+---------------------------------------------------
+Cycle=14 Time=145000
+  LP-MON: PC HOLD (Low Power) | PC=00000028
+  IF/ID : PC=00000024 | INS=0041c533
+  ID/EX : OP1=00000007 | OP2=0000000f | RD=9 | ALU_CTRL=3 | WE=1
+  EX/MEM: ALU_OUT=fffffffb | RD=7 | WE=1
+  MEM/WB: WB_DATA=00000007 | RD=7 | WE=1
+  OUTS  : PC=00000028 | INS=xxxxxxxx | ALU_RES=0000000f
+  WB    : Write x7 <= 00000007
+---------------------------------------------------
+Cycle=15 Time=155000
+  LP-MON: PC HOLD (Low Power) | PC=00000028
+  IF/ID : PC=00000024 | INS=0041c533
+  ID/EX : OP1=00000007 | OP2=0000000f | RD=9 | ALU_CTRL=3 | WE=1
+  EX/MEM: ALU_OUT=fffffffb | RD=7 | WE=1
+  MEM/WB: WB_DATA=00000007 | RD=7 | WE=1
+  OUTS  : PC=00000028 | INS=xxxxxxxx | ALU_RES=0000000f
+  WB    : Write x7 <= 00000007
+---------------------------------------------------
+Cycle=16 Time=165000
+  LP-MON: PC HOLD (Low Power) | PC=00000028
+  IF/ID : PC=00000024 | INS=0041c533
+  ID/EX : OP1=00000007 | OP2=0000000f | RD=9 | ALU_CTRL=3 | WE=1
+  EX/MEM: ALU_OUT=fffffffb | RD=7 | WE=1
+  MEM/WB: WB_DATA=00000007 | RD=7 | WE=1
+  OUTS  : PC=00000028 | INS=xxxxxxxx | ALU_RES=0000000f
+  WB    : Write x7 <= 00000007
+---------------------------------------------------
+Cycle=17 Time=175000
+  LP-MON: PC HOLD (Low Power) | PC=00000028
+  IF/ID : PC=00000024 | INS=0041c533
+  ID/EX : OP1=00000007 | OP2=0000000f | RD=9 | ALU_CTRL=3 | WE=1
+  EX/MEM: ALU_OUT=fffffffb | RD=7 | WE=1
+  MEM/WB: WB_DATA=00000007 | RD=7 | WE=1
+  OUTS  : PC=00000028 | INS=xxxxxxxx | ALU_RES=0000000f
+  WB    : Write x7 <= 00000007
+---------------------------------------------------
+Cycle=18 Time=185000
+  LP-MON: PC HOLD (Low Power) | PC=00000028
+  IF/ID : PC=00000024 | INS=0041c533
+  ID/EX : OP1=00000007 | OP2=0000000f | RD=9 | ALU_CTRL=3 | WE=1
+  EX/MEM: ALU_OUT=fffffffb | RD=7 | WE=1
+  MEM/WB: WB_DATA=00000007 | RD=7 | WE=1
+  OUTS  : PC=00000028 | INS=xxxxxxxx | ALU_RES=0000000f
+  WB    : Write x7 <= 00000007
+---------------------------------------------------
+Cycle=19 Time=195000
+  LP-MON: PC HOLD (Low Power) | PC=00000028
+  IF/ID : PC=00000024 | INS=0041c533
+  ID/EX : OP1=00000007 | OP2=0000000f | RD=9 | ALU_CTRL=3 | WE=1
+  EX/MEM: ALU_OUT=fffffffb | RD=7 | WE=1
+  MEM/WB: WB_DATA=00000007 | RD=7 | WE=1
+  OUTS  : PC=00000028 | INS=xxxxxxxx | ALU_RES=0000000f
+  WB    : Write x7 <= 00000007
+---------------------------------------------------
+Cycle=20 Time=205000
+  LP-MON: PC HOLD (Low Power) | PC=00000028
+  IF/ID : PC=00000024 | INS=0041c533
+  ID/EX : OP1=00000007 | OP2=0000000f | RD=9 | ALU_CTRL=3 | WE=1
+  EX/MEM: ALU_OUT=fffffffb | RD=7 | WE=1
+  MEM/WB: WB_DATA=00000007 | RD=7 | WE=1
+  OUTS  : PC=00000028 | INS=xxxxxxxx | ALU_RES=0000000f
+  WB    : Write x7 <= 00000007
+---------------------------------------------------
